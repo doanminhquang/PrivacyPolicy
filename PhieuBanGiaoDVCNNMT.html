@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách Quyền riêng tư (Privacy Policy) - Phiếu Bàn Giao DVC</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            color: #333333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid #218838;
+        }
+
+        h1,
+        h2 {
+            color: #218838;
+        }
+
+        h1 {
+            border-bottom: 1px solid #e9ecef;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+
+        .lang-switch button {
+            cursor: pointer;
+            padding: 6px 16px;
+            margin-left: 8px;
+            background: #e9ecef;
+            border: 1px solid #dee2e6;
+            border-radius: 20px;
+            font-weight: 600;
+            color: #6c757d;
+            transition: all 0.2s;
+        }
+
+        .lang-switch button:hover {
+            background: #d6d8db;
+        }
+
+        .lang-switch button.active {
+            background: #218838;
+            color: white;
+            border-color: #1e7e34;
+        }
+
+        .en-content {
+            display: none;
+            /* Initially hide English */
+        }
+
+        .updated-date {
+            font-style: italic;
+            color: #6c757d;
+            margin-bottom: 30px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="lang-switch">
+            <button id="btn-vi" class="active" onclick="switchLang('vi')">Tiếng Việt</button>
+            <button id="btn-en" onclick="switchLang('en')">English</button>
+        </div>
+
+        <div id="content-vi" class="vi-content">
+            <h1>Chính Sách Quyền Riêng Tư</h1>
+            <p class="updated-date">Cập nhật lần cuối: Tháng 03/2026</p>
+
+            <section>
+                <h2>1. Giới thiệu tổng quan</h2>
+                <p>Tiện ích mở rộng <strong>Phiếu Bàn Giao DVC - BNNMT</strong> được thiết kế nhằm hỗ trợ cán
+                    bộ trích xuất dữ liệu tự động và xuất biểu mẫu bàn giao hồ sơ định dạng Excel tại cổng dịch vụ công
+                    của bộ. Chúng tôi cam kết bảo vệ tuyệt đối quyền riêng tư và dữ liệu của bạn.</p>
+            </section>
+
+            <section>
+                <h2>2. Thu thập và Xử lý Dữ liệu Cá nhân</h2>
+                <p>Tiện ích của chúng tôi hoạt động theo nguyên tắc <strong>Không thu thập dữ liệu (Zero Data
+                        Tracking)</strong>:</p>
+                <ul>
+                    <li><strong>Không máy chủ trung gian:</strong> Sản phẩm không sở hữu, kết nối hay gửi bất kỳ dữ liệu
+                        cá nhân nào về máy chủ của bên thứ ba. Nhóm phát triển <strong>không có khả năng truy
+                            cập</strong> vào dữ liệu hay phiên đăng nhập của người dùng.</li>
+                    <li><strong>Bộ nhớ Nội bộ (Local):</strong> Việc trích xuất hồ sơ, đọc số liệu, phân tích Token (mã
+                        mã hoá bảo mật đăng nhập) và lập danh sách hồ sơ được mã hoá bằng Javascript dưới dạng quy trình
+                        xử lý thuần túy tại máy cục bộ (ngay trên thiết bị trình duyệt tính của cán bộ đang đăng nhập).
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Quyền hạn của tiện ích (Permissions)</h2>
+                <p>Để tiện ích có thể hoạt động đúng tính năng nghiệp vụ, chúng tôi yêu cầu các quyền hạn tối thiểu như
+                    sau:</p>
+                <ul>
+                    <li><strong><code>host_permissions</code>:</strong> Được sử dụng duy nhất nhằm mục đích gửi các API
+                        fetch dữ liệu một cách trực tiếp từ máy tính lên máy chủ hợp pháp của Bộ trưởng
+                        <em>(motcuannmt.mae.gov.vn)</em> và <em>(apigateway-dvcnnmt.mae.gov.vn)</em>, qua đó giúp bạn
+                        xuất file Excel mà không bị lỗi CORS chặn lại.
+                    </li>
+                    <li><strong><code>activeTab</code> & <code>scripting</code>:</strong> Tiện ích tự động lấy JWT token
+                        trong bộ nhớ lưu trữ phiên bản web hiện hành nhằm ủy quyền xuất file hồ sơ mà không yêu cầu bạn
+                        phải nhập lại mât khẩu, các quyền này tự hủy và đóng ngay khi tiện ích xuất file hoàn tất.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Lưu trữ cấu hình</h2>
+                <p>Các thiết lập cài đặt cấu hình tiêu đề xuất file Excel (ví dụ "Cơ quan 1", "Cơ quan 2") được lưu trực
+                    tiếp bằng <code>localStorage</code> của trình duyệt (trên thiết bị của bạn) theo quy chuẩn an toàn.
+                    Chúng sẽ tự động biến mất nếu bạn dỡ bỏ tiện ích.</p>
+            </section>
+
+            <section>
+                <h2>5. Liên hệ chúng tôi</h2>
+                <p>Nếu bạn có bất cứ thắc mắc nào liên quan đến Quyền bảo mật nội bộ và hoạt động của tiện ích, vui lòng
+                    liên hệ với nhà phát triển đại diện hoặc Ban Quản trị hệ thống IT nội bộ.</p>
+            </section>
+        </div>
+
+        <div id="content-en" class="en-content">
+            <h1>Privacy Policy</h1>
+            <p class="updated-date">Last updated: March 2026</p>
+
+            <section>
+                <h2>1. Introduction</h2>
+                <p>The <strong>Phiếu Bàn Giao DVC - BNNMT</strong> browser extension is designed to assist
+                    officials with automatic data extraction and exporting document handover forms to Excel directly
+                    from the public service portal. We are fully committed to protecting your privacy and data security.
+                </p>
+            </section>
+
+            <section>
+                <h2>2. Data Collection and Processing</h2>
+                <p>Our extension operates on a strict <strong>Zero Data Tracking</strong> principle:</p>
+                <ul>
+                    <li><strong>No External Servers:</strong> This product does not connect to, sync, or transmit any
+                        sensitive data to any third-party servers. The development team has <strong>no possible
+                            access</strong> to your data or login sessions.</li>
+                    <li><strong>Local Processing Only:</strong> Extracting records, reading data, decoding Security
+                        Tokens (JWT), and generating the Excel forms are all executed natively in Javascript directly
+                        within your web browser's local memory on your designated personnel computer.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Required Extension Permissions</h2>
+                <p>To function as intended, the extension adheres to the principle of least privilege, requiring only
+                    the following permissions:</p>
+                <ul>
+                    <li><strong><code>host_permissions</code>:</strong> Requested solely to make safe, direct API fetch
+                        calls from your computer to the official domains: <em>(motcuannmt.mae.gov.vn)</em> and
+                        <em>(apigateway-dvcnnmt.mae.gov.vn)</em>. This enables secure generation of the spreadsheet form
+                        without CORS blockages.
+                    </li>
+                    <li><strong><code>activeTab</code> & <code>scripting</code>:</strong> Allows the extension to read
+                        the temporary authentication token strictly from the currently active portal tab. This grants
+                        permission only to generate files on your behalf. All interactions dissolve safely upon closing
+                        the extension popup.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Local Settings Storage</h2>
+                <p>Your tailored customization inputs (such as "Agency heading 1", "Agency heading 2" for the exported
+                    Excel document) are stored locally in your browser leveraging the standard secured
+                    <code>localStorage</code> API. These settings will be permanently wiped if the extension is
+                    uninstalled.
+                </p>
+            </section>
+
+            <section>
+                <h2>5. Contact Us</h2>
+                <p>If you have any questions, concerns, or technical issues regarding this privacy policy or the tool
+                    infrastructure, please contact the represented internal developer or the internal IT Department
+                    directly.</p>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            const viContent = document.getElementById('content-vi');
+            const enContent = document.getElementById('content-en');
+            const btnVi = document.getElementById('btn-vi');
+            const btnEn = document.getElementById('btn-en');
+
+            if (lang === 'en') {
+                viContent.style.display = 'none';
+                enContent.style.display = 'block';
+                btnVi.classList.remove('active');
+                btnEn.classList.add('active');
+                document.title = "Privacy Policy - Phiếu Bàn Giao DVC";
+            } else {
+                viContent.style.display = 'block';
+                enContent.style.display = 'none';
+                btnEn.classList.remove('active');
+                btnVi.classList.add('active');
+                document.title = "Chính sách Quyền riêng tư (Privacy Policy) - Phiếu Bàn Giao DVC";
+            }
+        }
+    </script>
+</body>
+
+</html>
