@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính Sách Quyền Riêng Tư | Privacy Policy — ILIS Storage Proxy</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2a9d8f;
+            font-size: 2.5em;
+        }
+
+        h2 {
+            color: #264653;
+        }
+
+        h3 {
+            color: #2a9d8f;
+            margin-top: 15px;
+        }
+
+        p, li {
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        code {
+            background-color: #eef2f5;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.92em;
+        }
+
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: #2a9d8f;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #264653;
+            transform: scale(1.1);
+        }
+
+        button:focus {
+            outline: none;
+        }
+
+        .active-lang {
+            background-color: #264653;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .lang {
+            display: none;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .container h3 {
+            margin-bottom: 10px;
+        }
+
+        .container p {
+            margin-bottom: 15px;
+        }
+
+        .updated {
+            color: #666;
+            font-size: 0.95em;
+        }
+    </style>
+</head>
+<body>
+    <h1>ILIS Storage Proxy</h1>
+
+    <button id="btn-vi" class="active-lang" onclick="switchLang('vi')">Tiếng Việt</button>
+    <button id="btn-en" onclick="switchLang('en')">English</button>
+
+    <div id="vi" class="lang active container">
+        <h2>Chính Sách Quyền Riêng Tư</h2>
+        <p class="updated"><strong>Cập nhật lần cuối:</strong> 18/12/2026</p>
+        <p>Tiện ích trình duyệt <strong>ILIS Storage Proxy</strong> cam kết tôn trọng và bảo vệ quyền riêng tư của người dùng. Tiện ích chỉ sử dụng các quyền cần thiết để hoạt động và không thu thập dữ liệu cá nhân.</p>
+
+        <h3>1. Quyền truy cập</h3>
+        <ul>
+            <li><strong><code>storage</code></strong>: Dùng để lưu cục bộ trên trình duyệt (<code>chrome.storage.local</code>) trạng thái bật/tắt tiện ích, cấu hình tiền tố URL đích, URL máy chủ proxy, bộ đếm và danh sách tối đa 25 URL gần nhất đã được chuyển hướng.</li>
+            <li><strong>Quyền truy cập trang web (<code>https://ilis-cadas-c2.vnpt.vn/*</code>)</strong>: Chỉ hoạt động trên trang này để nhận diện và viết lại URL của các yêu cầu tải tệp (<code>fetch</code>, <code>XHR</code>, <code>window.open</code>, liên kết tải) trỏ tới <code>https://ilis-storage-c2.vnpt.vn</code> sang máy chủ proxy được cấu hình.</li>
+        </ul>
+
+        <h3>2. Dữ liệu thu thập &amp; Lưu trữ cục bộ</h3>
+        <p>ILIS Storage Proxy <strong>không thu thập, lưu trữ trên máy chủ từ xa, bán hoặc chia sẻ</strong> bất kỳ thông tin cá nhân nào của người dùng (như họ tên, email, mật khẩu, cookie, hay lịch sử duyệt web chung).</p>
+        <p>Mọi cấu hình và nhật ký hiển thị chỉ tồn tại cục bộ trên thiết bị của bạn và bạn có thể xóa bất cứ lúc nào bằng nút <strong>"Xóa log"</strong> trong cửa sổ Popup hoặc gỡ cài đặt tiện ích.</p>
+
+        <h3>3. Chuyển tiếp yêu cầu qua Proxy</h3>
+        <p>Khi tính năng chuyển hướng đang bật và bạn truy cập trang <code>https://ilis-cadas-c2.vnpt.vn</code>, các yêu cầu tải tệp khớp với tiền tố URL đích sẽ được chuyển hướng tới địa chỉ Proxy URL mà bạn đã cấu hình (mặc định: <code>https://download-proxy.doanquang2309.workers.dev/api/download</code>). Bạn có thể tắt tính năng này hoặc thay đổi Proxy URL bất cứ lúc nào trong Popup.</p>
+
+        <h3>4. Thay đổi chính sách &amp; Liên hệ</h3>
+        <p>Chính sách này có thể được cập nhật theo các phiên bản mới của tiện ích. Nếu có câu hỏi về quyền riêng tư, vui lòng liên hệ quản trị viên phát hành tiện ích trên trang Chrome Web Store.</p>
+    </div>
+
+    <div id="en" class="lang container">
+        <h2>Privacy Policy</h2>
+        <p class="updated"><strong>Last updated:</strong> December 18, 2026</p>
+        <p>The <strong>ILIS Storage Proxy</strong> browser extension is committed to respecting and protecting your privacy. This extension only uses necessary permissions to function and does not collect personal data.</p>
+
+        <h3>1. Permissions</h3>
+        <ul>
+            <li><strong><code>storage</code></strong>: Used to locally store in your browser (<code>chrome.storage.local</code>) the extension's enabled/disabled state, target URL prefix, proxy server URL, counter, and up to the 25 most recent redirected URLs.</li>
+            <li><strong>Host access (<code>https://ilis-cadas-c2.vnpt.vn/*</code>)</strong>: Runs only on this site to detect and rewrite file download requests (<code>fetch</code>, <code>XHR</code>, <code>window.open</code>, download links) pointing to <code>https://ilis-storage-c2.vnpt.vn</code> through the configured proxy server.</li>
+        </ul>
+
+        <h3>2. Data Collection &amp; Local Storage</h3>
+        <p>ILIS Storage Proxy <strong>does not collect, store on remote servers, sell, or share</strong> any personal information from users (such as name, email, passwords, cookies, or general browsing history).</p>
+        <p>All settings and the request log exist solely on your local device and can be cleared at any time using the <strong>"Xóa log"</strong> button in the Popup or by uninstalling the extension.</p>
+
+        <h3>3. Proxy Request Forwarding</h3>
+        <p>When redirection is enabled and you visit <code>https://ilis-cadas-c2.vnpt.vn</code>, file download requests matching the target URL prefix are forwarded to the Proxy URL you configured (default: <code>https://download-proxy.doanquang2309.workers.dev/api/download</code>). You can disable this feature or change the Proxy URL at any time in the Popup.</p>
+
+        <h3>4. Policy Changes &amp; Contact</h3>
+        <p>This policy may be updated with future versions of the extension. If you have any questions about privacy, please contact the extension publisher on the Chrome Web Store listing page.</p>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+            document.getElementById(lang).classList.add('active');
+            document.querySelectorAll('button').forEach(btn => btn.classList.remove('active-lang'));
+            document.getElementById('btn-' + lang).classList.add('active-lang');
+        }
+    </script>
+</body>
+</html>
